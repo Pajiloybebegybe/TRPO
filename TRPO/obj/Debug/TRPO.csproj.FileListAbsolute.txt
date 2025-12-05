@@ -1,0 +1,10 @@
+F:\github\TRPO\TRPO\obj\Debug\TRPO.csproj.AssemblyReference.cache
+F:\github\TRPO\TRPO\obj\Debug\TRPO.Properties.Resources.resources
+F:\github\TRPO\TRPO\obj\Debug\TRPO.csproj.GenerateResource.cache
+F:\github\TRPO\TRPO\obj\Debug\TRPO.csproj.CoreCompileInputs.cache
+F:\github\TRPO\TRPO\bin\Debug\TRPO.exe.config
+F:\github\TRPO\TRPO\bin\Debug\TRPO.exe
+F:\github\TRPO\TRPO\bin\Debug\TRPO.pdb
+F:\github\TRPO\TRPO\obj\Debug\TRPO.Form1.resources
+F:\github\TRPO\TRPO\obj\Debug\TRPO.exe
+F:\github\TRPO\TRPO\obj\Debug\TRPO.pdb
