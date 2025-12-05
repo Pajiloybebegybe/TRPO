@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "F:\\github\\TRPO\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|f:\\github\\trpo\\trpo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|solutionrelative:trpo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|F:\\github\\TRPO\\trpo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|solutionrelative:trpo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|F:\\github\\TRPO\\trpo\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|solutionrelative:trpo\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|F:\\github\\TRPO\\trpo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|solutionrelative:trpo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|F:\\github\\TRPO\\trpo\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|solutionrelative:trpo\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|f:\\github\\trpo\\trpo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6D1B4A52-FC24-4F44-96B9-F6EB8AD22D4E}|TRPO\\TRPO.csproj|solutionrelative:trpo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,17 +26,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "F:\\github\\TRPO\\TRPO\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "TRPO\\Form1.Designer.cs",
               "ToolTip": "F:\\github\\TRPO\\TRPO\\Form1.Designer.cs",
               "RelativeToolTip": "TRPO\\Form1.Designer.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAIAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T17:32:58.072Z",
               "EditorCaption": ""
@@ -51,24 +51,25 @@
               "RelativeToolTip": "TRPO\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-05T17:31:53.641Z"
+              "WhenOpened": "2025-12-05T17:31:53.641Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "F:\\github\\TRPO\\TRPO\\Form1.cs",
               "RelativeDocumentMoniker": "TRPO\\Form1.cs",
               "ToolTip": "F:\\github\\TRPO\\TRPO\\Form1.cs",
               "RelativeToolTip": "TRPO\\Form1.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAewBoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-05T17:31:34.307Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "F:\\github\\TRPO\\TRPO\\Form1.cs",
               "RelativeDocumentMoniker": "TRPO\\Form1.cs",
